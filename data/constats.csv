@@ -1,0 +1,6 @@
+id;controle;constat;gravite;proprietaire;echeance;statut
+F01;C01;Droits excessifs sur l'application de paiements;Élevée;Équipe IAM;2026-11-30;ouvert
+F02;C03;12 vulnérabilités critiques hors délai sur la DMZ;Élevée;Production;2026-12-15;ouvert
+F03;C10;Journaux administrateurs non conservés 12 mois;Moyenne;SOC;2027-01-31;ouvert
+F04;C01;Revue non signée par le propriétaire applicatif;Faible;Équipe IAM;2026-10-31;clos
+F05;C10;Comptes génériques administrateurs sans traçabilité;Élevée;Production;2026-11-15;ouvert

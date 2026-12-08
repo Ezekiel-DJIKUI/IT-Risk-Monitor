@@ -1,0 +1,13 @@
+{
+  "organisation": "Banque fictive « Banque Exemple » – fonction IT",
+  "indicateurs": [
+    {"id": "KRI-01", "categorie": "Vulnérabilités", "fr": "Vulnérabilités critiques non corrigées au-delà de 30 jours", "en": "Critical vulnerabilities unpatched after 30 days", "unite": "nb", "sens": "max", "alerte": 5, "limite": 10},
+    {"id": "KRI-02", "categorie": "Accès", "fr": "Comptes à privilèges non revus dans le trimestre", "en": "Privileged accounts not reviewed this quarter", "unite": "%", "sens": "max", "alerte": 5, "limite": 10},
+    {"id": "KRI-03", "categorie": "Accès", "fr": "Comptes actifs de collaborateurs partis", "en": "Active accounts of leavers", "unite": "nb", "sens": "max", "alerte": 1, "limite": 5},
+    {"id": "KRI-04", "categorie": "Incidents", "fr": "Incidents IT majeurs dans le mois", "en": "Major IT incidents in the month", "unite": "nb", "sens": "max", "alerte": 2, "limite": 4},
+    {"id": "KRI-05", "categorie": "Continuité", "fr": "Disponibilité des applications critiques", "en": "Critical application availability", "unite": "%", "sens": "min", "alerte": 99.5, "limite": 99.0},
+    {"id": "KRI-06", "categorie": "Continuité", "fr": "Sauvegardes critiques en échec non rejouées", "en": "Failed critical backups not re-run", "unite": "nb", "sens": "max", "alerte": 1, "limite": 3},
+    {"id": "KRI-07", "categorie": "Tiers", "fr": "Prestataires critiques sans évaluation de sécurité à jour", "en": "Critical vendors without an up-to-date security assessment", "unite": "%", "sens": "max", "alerte": 10, "limite": 20},
+    {"id": "KRI-08", "categorie": "Obsolescence", "fr": "Serveurs sur un système hors support", "en": "Servers on an unsupported operating system", "unite": "%", "sens": "max", "alerte": 3, "limite": 8}
+  ]
+}

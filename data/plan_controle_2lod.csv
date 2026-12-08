@@ -1,0 +1,11 @@
+id;controle;domaine;frequence;statut;resultat
+C01;Revue des droits d'accès aux applications critiques;Accès;Trimestrielle;realise;insuffisant
+C02;Désactivation des comptes des collaborateurs partis;Accès;Mensuelle;realise;satisfaisant
+C03;Respect des délais de correction des vulnérabilités;Vulnérabilités;Mensuelle;realise;insuffisant
+C04;Tests de restauration des sauvegardes;Continuité;Semestrielle;realise;satisfaisant
+C05;Test du plan de reprise informatique;Continuité;Annuelle;non_realise;
+C06;Évaluation de sécurité des prestataires critiques;Tiers;Annuelle;en_cours;
+C07;Gestion des changements en production;Changements;Trimestrielle;realise;satisfaisant
+C08;Revue des incidents majeurs et de leurs actions;Incidents;Mensuelle;realise;satisfaisant
+C09;Inventaire et obsolescence des serveurs;Obsolescence;Semestrielle;non_realise;
+C10;Journalisation des accès administrateurs;Accès;Trimestrielle;realise;insuffisant

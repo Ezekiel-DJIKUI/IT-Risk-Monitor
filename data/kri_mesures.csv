@@ -1,0 +1,24 @@
+kri;periode;valeur;source
+KRI-01;2026-09;4;Scanner de vulnérabilités
+KRI-01;2026-10;7;Scanner de vulnérabilités
+KRI-01;2026-11;12;Scanner de vulnérabilités
+KRI-02;2026-09;3;Revue IAM
+KRI-02;2026-10;4;Revue IAM
+KRI-02;2026-11;6;Revue IAM
+KRI-03;2026-09;0;Annuaire / RH
+KRI-03;2026-10;2;Annuaire / RH
+KRI-03;2026-11;1;Annuaire / RH
+KRI-04;2026-09;1;Outil de gestion des incidents
+KRI-04;2026-10;3;Outil de gestion des incidents
+KRI-04;2026-11;1;Outil de gestion des incidents
+KRI-05;2026-09;99.8;Supervision
+KRI-05;2026-10;99.4;Supervision
+KRI-05;2026-11;99.7;Supervision
+KRI-06;2026-09;0;Console de sauvegarde
+KRI-06;2026-10;0;Console de sauvegarde
+KRI-06;2026-11;0;Console de sauvegarde
+KRI-07;2026-09;25;Gestion des tiers
+KRI-07;2026-10;22;Gestion des tiers
+KRI-07;2026-11;21;Gestion des tiers
+KRI-08;2026-09;4;CMDB
+KRI-08;2026-10;4;CMDB
